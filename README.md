@@ -1,31 +1,33 @@
 # Mechanica
 
-Android mechanics simulation sandbox; V2 work in progress with V1 validation documented.
+An offline mechanics sandbox for Android. Build a system from masses, anchors, and connections, run it in 3D, then use plots and saved trajectories to compare experiments.
 
-## Technology
+**Version 2 is in development.** This repository contains the source and a browser preview. The archive includes results from version 1 and the version 2 development checkpoint. A verified version 2 APK is still pending.
 
-JavaScript, Three.js, Android / Java and numerical mechanics.
+![Mechanica version 2 running in a browser](preview.png)
 
-## Source
+## Try an experiment
 
-The complete current source snapshot contains **51 files**, including its original folder structure and project documentation.
+Run the spherical pendulum in **Experiments**. In **Measure**, choose **Keep this run**. Reset the scene, change the rod length under **Adjust**, and run it again to compare the trajectories. For a larger system, use **Build** to connect a chain or a flexible sheet of 25 masses and 72 springs.
 
-[Download complete source](mechanica-source.zip)
+## What changed in version 2
 
-Extract the ZIP, then open the `mechanica/` folder. Its original `README.md` contains the project-specific setup and build instructions.
+- A background worker advances the simulation in fixed time steps. The renderer interpolates motion between updates and stops redrawing while paused.
+- Direct dragging and a two-tap connection tool make it possible to edit a scene on a small screen.
+- Elastic cords pull only when stretched. A planar mode keeps motion in the XY plane.
+- Reference graphs and a ghost trajectory show the effect of changing an initial condition.
 
-## Review
+## Source and tests
 
-Representative source excerpts are available in [CODE_EXAMPLES.md](CODE_EXAMPLES.md). The excerpts are for review; use the complete source snapshot to build or run the project.
+[Download the 51-file snapshot](mechanica-source.zip) · [Verify the checksum](SHA256SUMS.txt) · [Read code excerpts](CODE_EXAMPLES.md)
 
-## Preview
+After extracting the ZIP, start with `mechanica/STATUS-V2.md`. The bundled README and verification notes mainly describe version 1. The physics model is in `src/physics.js`, the scene builders are in `src/builders.js`, and `src/worker.js` runs the simulation loop.
 
-![Project interface preview](preview.png)
+With Node.js 20 or newer, run these commands from the extracted `mechanica/` folder to check the physics without building the Android app.
 
-V2 browser interface preview. This is not a verified Android-device screenshot.
+```sh
+node tests/physics.test.js
+node tests/v2-physics.test.js
+```
 
-## Scope and validation
-
-The original project documentation, attribution, dependency notices and stated limitations are preserved inside the source snapshot. Existing validation evidence is retained; this repository upload does not imply new runtime or platform validation.
-
-Private signing keys, local credentials and hosting metadata are excluded.
+All 15 checks passed on the published source with Node.js 24. They cover motion, energy, constraints, collisions, loading older scenes, and the version 2 builders. Android performance and device behavior still need separate testing.
