@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "name": "Inclined plane",
+  "bodies": [
+    {
+      "id": 1,
+      "name": "Sliding mass",
+      "p": [
+        3,
+        2.15,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.4,
+      "fixed": false,
+      "color": "#8b9dff"
+    }
+  ],
+  "links": [],
+  "world": {
+    "gravity": [
+      0,
+      -9.81,
+      0
+    ],
+    "drag": 0,
+    "floor": true,
+    "tilt": 30,
+    "collisions": true,
+    "restitution": 0,
+    "friction": 0.15,
+    "mutual": false,
+    "G": 1,
+    "softening": 0.15,
+    "hz": 240,
+    "iterations": 16
+  }
+}

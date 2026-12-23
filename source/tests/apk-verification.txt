@@ -1,0 +1,35 @@
+----------
+1. WARNING in /workspace/scratch/7f5f5f6530bb/Mechanica/app/src/main/java/in/annany/mechanica/MainActivity.java (at line 27)
+	getWindow().setStatusBarColor(Color.rgb(11,16,25));
+	            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The method setStatusBarColor(int) from the type Window is deprecated
+----------
+2. WARNING in /workspace/scratch/7f5f5f6530bb/Mechanica/app/src/main/java/in/annany/mechanica/MainActivity.java (at line 28)
+	getWindow().setNavigationBarColor(Color.rgb(11,16,25));
+	            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The method setNavigationBarColor(int) from the type Window is deprecated
+----------
+3. WARNING in /workspace/scratch/7f5f5f6530bb/Mechanica/app/src/main/java/in/annany/mechanica/MainActivity.java (at line 31)
+	if(android.os.Build.VERSION.SDK_INT>=30){getWindow().setDecorFitsSystemWindows(false);root.setOnApplyWindowInsetsListener((view,insets)->{android.graphics.Insets bars=insets.getInsets(WindowInsets.Type.systemBars()|WindowInsets.Type.displayCutout()|WindowInsets.Type.ime());view.setPadding(bars.left,bars.top,bars.right,bars.bottom);return insets;});root.requestApplyInsets();}
+	                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+The method setDecorFitsSystemWindows(boolean) from the type Window is deprecated
+----------
+4. WARNING in /workspace/scratch/7f5f5f6530bb/Mechanica/app/src/main/java/in/annany/mechanica/MainActivity.java (at line 72)
+	@Override public void onBackPressed(){if(web!=null)web.evaluateJavascript("(function(){var m=document.getElementById('modal');if(m&&!m.classList.contains('hidden')){m.classList.add('hidden');return true;}return false;})()",value->{if(!"true".equals(value))super.onBackPressed();});else super.onBackPressed();}
+	                                                                                                                                                                                                                                                                      ^^^^^^^^^^^^^^^
+The method onBackPressed() from the type Activity is deprecated
+----------
+5. WARNING in /workspace/scratch/7f5f5f6530bb/Mechanica/app/src/main/java/in/annany/mechanica/MainActivity.java (at line 72)
+	@Override public void onBackPressed(){if(web!=null)web.evaluateJavascript("(function(){var m=document.getElementById('modal');if(m&&!m.classList.contains('hidden')){m.classList.add('hidden');return true;}return false;})()",value->{if(!"true".equals(value))super.onBackPressed();});else super.onBackPressed();}
+	                                                                                                                                                                                                                                                                                                    ^^^^^^^^^^^^^^^
+The method onBackPressed() from the type Activity is deprecated
+----------
+5 problems (5 warnings)
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1

@@ -1,0 +1,19 @@
+{
+  "name": "mechanica",
+  "version": "2.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "bundle": "esbuild src/app.js --bundle --minify --target=chrome80 --outfile=app/src/main/assets/app.js && esbuild src/worker.js --bundle --minify --target=chrome80 --outfile=app/src/main/assets/physics-worker.js",
+    "test": "node tests/physics.test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "esbuild": "^0.25.10",
+    "three": "^0.169.0"
+  },
+  "private": true
+}

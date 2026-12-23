@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {Physics,body,defaults,validate} from '../src/physics.js';
+import {makeAssembly,extraPresets} from '../src/builders.js';
+const scene=(bodies,links=[],world={})=>({version:1,name:'Test',bodies,links,world:{...defaults(),gravity:[0,0,0],floor:false,collisions:false,...world}});
+let pass=0;const test=(name,fn)=>{fn();console.log('PASS '+name);pass++};
+test('Elastic cord is force-free while slack',()=>{const s=new Physics(scene([body(1,[0,0,0],{fixed:true}),body(2,[1,0,0])],[{a:1,b:2,type:'bungee',length:2,k:30,damping:0}]));assert.equal(s.energy().potential,0);assert.equal(s.forces()[1][0],0);for(let i=0;i<240;i++)s.step();assert.equal(s.bodies[1].p[0],1)});
+test('Elastic cord tension and potential match Hooke law',()=>{const s=new Physics(scene([body(1,[0,0,0],{fixed:true}),body(2,[3,0,0])],[{a:1,b:2,type:'bungee',length:2,k:30,damping:0}]));assert.equal(s.forces()[1][0],-30);assert.equal(s.energy().potential,15)});
+test('Planar mode suppresses depth acceleration and velocity',()=>{const s=new Physics(scene([body(1,[1,2,3],{v:[0,0,5],force:[0,0,10]})],[],{planar:true}));for(let i=0;i<240;i++)s.step();assert.equal(s.bodies[0].p[2],0);assert.equal(s.bodies[0].v[2],0)});
+test('Version 1 scenes remain importable',()=>{const s=scene([body(1)]);delete s.world.planar;assert.equal(validate(s).world.planar,false)});
+test('Every builder remains finite for 15 simulated seconds',()=>{for(const type of ['pendulum','chain','wave','grid','bungee']){const s=new Physics(makeAssembly(type));for(let i=0;i<15*s.world.hz;i++)s.step();assert.ok(s.bodies.every(b=>[...b.p,...b.v].every(Number.isFinite)));}});
+console.log(`${pass} V2 physics checks passed`);

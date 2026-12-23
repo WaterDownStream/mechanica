@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "name": "Spherical pendulum",
+  "bodies": [
+    {
+      "id": 1,
+      "name": "Pivot",
+      "p": [
+        0,
+        6,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.14,
+      "fixed": true,
+      "color": "#8b9dff"
+    },
+    {
+      "id": 2,
+      "name": "Bob",
+      "p": [
+        2.4,
+        2.8,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        2
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.35,
+      "fixed": false,
+      "color": "#ffb86b"
+    }
+  ],
+  "links": [
+    {
+      "a": 1,
+      "b": 2,
+      "type": "rod",
+      "length": 4,
+      "k": 30,
+      "damping": 0
+    }
+  ],
+  "world": {
+    "gravity": [
+      0,
+      -9.81,
+      0
+    ],
+    "drag": 0,
+    "floor": false,
+    "tilt": 0,
+    "collisions": true,
+    "restitution": 0.8,
+    "friction": 0.12,
+    "mutual": false,
+    "G": 1,
+    "softening": 0.15,
+    "hz": 240,
+    "iterations": 16
+  }
+}

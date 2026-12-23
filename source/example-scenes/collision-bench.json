@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "name": "Collision bench",
+  "bodies": [
+    {
+      "id": 1,
+      "name": "Incoming mass",
+      "p": [
+        -3,
+        2,
+        0
+      ],
+      "v": [
+        3,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 2,
+      "radius": 0.5,
+      "fixed": false,
+      "color": "#8b9dff"
+    },
+    {
+      "id": 2,
+      "name": "Target mass",
+      "p": [
+        1,
+        2,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.5,
+      "fixed": false,
+      "color": "#ffb86b"
+    }
+  ],
+  "links": [],
+  "world": {
+    "gravity": [
+      0,
+      0,
+      0
+    ],
+    "drag": 0,
+    "floor": false,
+    "tilt": 0,
+    "collisions": true,
+    "restitution": 1,
+    "friction": 0,
+    "mutual": false,
+    "G": 1,
+    "softening": 0.15,
+    "hz": 240,
+    "iterations": 16
+  }
+}

@@ -1,0 +1,16 @@
+
+> mechanica@1.0.0 test
+> node tests/physics.test.js
+
+PASS Ballistic trajectory matches analytic result · position error < 10⁻⁸ m
+PASS Harmonic oscillator period and energy · one-period error < 10⁻⁴ m
+PASS Elastic collision conserves momentum and energy
+PASS Ground contact respects floor
+PASS Rigid pendulum constraint holds · energy change -0.000050% / 10 s
+PASS Rope permits slack
+PASS Two-body gravity conserves momentum / bounded energy · relative energy change 2.56e-9
+PASS Drag dissipates energy
+PASS All 12 presets remain finite for 15 seconds
+PASS Malformed imports rejected
+
+10 physics / validation tests passed.

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "name": "Elastic pendulum",
+  "bodies": [
+    {
+      "id": 1,
+      "name": "Ceiling anchor",
+      "p": [
+        0,
+        6,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.16,
+      "fixed": true,
+      "color": "#8b9dff"
+    },
+    {
+      "id": 2,
+      "name": "Oscillating mass",
+      "p": [
+        2.2,
+        3.2,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        1.5
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1.4,
+      "radius": 0.38,
+      "fixed": false,
+      "color": "#ffb86b"
+    }
+  ],
+  "links": [
+    {
+      "a": 1,
+      "b": 2,
+      "type": "spring",
+      "length": 2.3,
+      "k": 24,
+      "damping": 0.03
+    }
+  ],
+  "world": {
+    "gravity": [
+      0,
+      -9.81,
+      0
+    ],
+    "drag": 0,
+    "floor": true,
+    "tilt": 0,
+    "collisions": true,
+    "restitution": 0.8,
+    "friction": 0.12,
+    "mutual": false,
+    "G": 1,
+    "softening": 0.15,
+    "hz": 240,
+    "iterations": 16
+  }
+}

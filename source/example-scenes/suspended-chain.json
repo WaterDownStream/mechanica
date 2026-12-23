@@ -1,0 +1,436 @@
+{
+  "version": 1,
+  "name": "Suspended chain",
+  "bodies": [
+    {
+      "id": 1,
+      "name": "Left support",
+      "p": [
+        -3,
+        5,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.12,
+      "fixed": true,
+      "color": "#8b9dff"
+    },
+    {
+      "id": 2,
+      "name": "Link 1",
+      "p": [
+        -2.4,
+        5,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 0.3,
+      "radius": 0.12,
+      "fixed": false,
+      "color": "#ffb86b"
+    },
+    {
+      "id": 3,
+      "name": "Link 2",
+      "p": [
+        -1.8,
+        5,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 0.3,
+      "radius": 0.12,
+      "fixed": false,
+      "color": "#72e2c3"
+    },
+    {
+      "id": 4,
+      "name": "Link 3",
+      "p": [
+        -1.2000000000000002,
+        5,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 0.3,
+      "radius": 0.12,
+      "fixed": false,
+      "color": "#ff829f"
+    },
+    {
+      "id": 5,
+      "name": "Link 4",
+      "p": [
+        -0.6000000000000001,
+        5,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 0.3,
+      "radius": 0.12,
+      "fixed": false,
+      "color": "#76c7ff"
+    },
+    {
+      "id": 6,
+      "name": "Link 5",
+      "p": [
+        0,
+        5,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 0.3,
+      "radius": 0.12,
+      "fixed": false,
+      "color": "#c59bff"
+    },
+    {
+      "id": 7,
+      "name": "Link 6",
+      "p": [
+        0.5999999999999996,
+        5,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 0.3,
+      "radius": 0.12,
+      "fixed": false,
+      "color": "#8b9dff"
+    },
+    {
+      "id": 8,
+      "name": "Link 7",
+      "p": [
+        1.2000000000000002,
+        5,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 0.3,
+      "radius": 0.12,
+      "fixed": false,
+      "color": "#ffb86b"
+    },
+    {
+      "id": 9,
+      "name": "Link 8",
+      "p": [
+        1.7999999999999998,
+        5,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 0.3,
+      "radius": 0.12,
+      "fixed": false,
+      "color": "#72e2c3"
+    },
+    {
+      "id": 10,
+      "name": "Link 9",
+      "p": [
+        2.3999999999999995,
+        5,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 0.3,
+      "radius": 0.12,
+      "fixed": false,
+      "color": "#ff829f"
+    },
+    {
+      "id": 11,
+      "name": "Right support",
+      "p": [
+        3,
+        5,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 0.3,
+      "radius": 0.12,
+      "fixed": true,
+      "color": "#76c7ff"
+    }
+  ],
+  "links": [
+    {
+      "a": 1,
+      "b": 2,
+      "type": "rope",
+      "length": 0.72,
+      "k": 30,
+      "damping": 0
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "type": "rope",
+      "length": 0.72,
+      "k": 30,
+      "damping": 0
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "type": "rope",
+      "length": 0.72,
+      "k": 30,
+      "damping": 0
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "type": "rope",
+      "length": 0.72,
+      "k": 30,
+      "damping": 0
+    },
+    {
+      "a": 5,
+      "b": 6,
+      "type": "rope",
+      "length": 0.72,
+      "k": 30,
+      "damping": 0
+    },
+    {
+      "a": 6,
+      "b": 7,
+      "type": "rope",
+      "length": 0.72,
+      "k": 30,
+      "damping": 0
+    },
+    {
+      "a": 7,
+      "b": 8,
+      "type": "rope",
+      "length": 0.72,
+      "k": 30,
+      "damping": 0
+    },
+    {
+      "a": 8,
+      "b": 9,
+      "type": "rope",
+      "length": 0.72,
+      "k": 30,
+      "damping": 0
+    },
+    {
+      "a": 9,
+      "b": 10,
+      "type": "rope",
+      "length": 0.72,
+      "k": 30,
+      "damping": 0
+    },
+    {
+      "a": 10,
+      "b": 11,
+      "type": "rope",
+      "length": 0.72,
+      "k": 30,
+      "damping": 0
+    }
+  ],
+  "world": {
+    "gravity": [
+      0,
+      -9.81,
+      0
+    ],
+    "drag": 0.04,
+    "floor": true,
+    "tilt": 0,
+    "collisions": false,
+    "restitution": 0.8,
+    "friction": 0.12,
+    "mutual": false,
+    "G": 1,
+    "softening": 0.15,
+    "hz": 240,
+    "iterations": 16
+  }
+}

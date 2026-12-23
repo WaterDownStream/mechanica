@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "name": "Driven resonance",
+  "bodies": [
+    {
+      "id": 1,
+      "name": "Wall anchor",
+      "p": [
+        -3,
+        3,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.14,
+      "fixed": true,
+      "color": "#8b9dff"
+    },
+    {
+      "id": 2,
+      "name": "Driven mass",
+      "p": [
+        0,
+        3,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        2,
+        0,
+        0
+      ],
+      "frequency": 0.87,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.25,
+      "fixed": false,
+      "color": "#ffb86b"
+    }
+  ],
+  "links": [
+    {
+      "a": 1,
+      "b": 2,
+      "type": "spring",
+      "length": 3,
+      "k": 30,
+      "damping": 0.12
+    }
+  ],
+  "world": {
+    "gravity": [
+      0,
+      0,
+      0
+    ],
+    "drag": 0,
+    "floor": false,
+    "tilt": 0,
+    "collisions": true,
+    "restitution": 0.8,
+    "friction": 0.12,
+    "mutual": false,
+    "G": 1,
+    "softening": 0.15,
+    "hz": 240,
+    "iterations": 16
+  }
+}

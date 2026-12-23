@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "name": "Coupled oscillators",
+  "bodies": [
+    {
+      "id": 1,
+      "name": "Left anchor",
+      "p": [
+        -4,
+        3,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.14,
+      "fixed": true,
+      "color": "#8b9dff"
+    },
+    {
+      "id": 2,
+      "name": "Oscillator A",
+      "p": [
+        -1.5,
+        3,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.25,
+      "fixed": false,
+      "color": "#ffb86b"
+    },
+    {
+      "id": 3,
+      "name": "Oscillator B",
+      "p": [
+        0,
+        3,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.25,
+      "fixed": false,
+      "color": "#72e2c3"
+    },
+    {
+      "id": 4,
+      "name": "Oscillator C",
+      "p": [
+        2,
+        3,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.25,
+      "fixed": false,
+      "color": "#ff829f"
+    },
+    {
+      "id": 5,
+      "name": "Right anchor",
+      "p": [
+        4,
+        3,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.14,
+      "fixed": true,
+      "color": "#76c7ff"
+    }
+  ],
+  "links": [
+    {
+      "a": 1,
+      "b": 2,
+      "type": "spring",
+      "length": 2,
+      "k": 30,
+      "damping": 0
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "type": "spring",
+      "length": 2,
+      "k": 30,
+      "damping": 0
+    },
+    {
+      "a": 3,
+      "b": 4,
+      "type": "spring",
+      "length": 2,
+      "k": 30,
+      "damping": 0
+    },
+    {
+      "a": 4,
+      "b": 5,
+      "type": "spring",
+      "length": 2,
+      "k": 30,
+      "damping": 0
+    }
+  ],
+  "world": {
+    "gravity": [
+      0,
+      0,
+      0
+    ],
+    "drag": 0,
+    "floor": false,
+    "tilt": 0,
+    "collisions": true,
+    "restitution": 0.8,
+    "friction": 0.12,
+    "mutual": false,
+    "G": 1,
+    "softening": 0.15,
+    "hz": 240,
+    "iterations": 16
+  }
+}

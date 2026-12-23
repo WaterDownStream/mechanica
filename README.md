@@ -19,11 +19,11 @@ Run the spherical pendulum in **Experiments**. In **Measure**, choose **Keep thi
 
 ## Source and tests
 
-[Download the 51-file snapshot](mechanica-source.zip) · [Verify the checksum](SHA256SUMS.txt) · [Read code excerpts](CODE_EXAMPLES.md)
+[Browse the source](source/) · [Download the 51-file snapshot](mechanica-source.zip) · [Verify the checksum](SHA256SUMS.txt) · [Read code excerpts](CODE_EXAMPLES.md)
 
-After extracting the ZIP, start with `mechanica/STATUS-V2.md`. The bundled README and verification notes mainly describe version 1. The physics model is in `src/physics.js`, the scene builders are in `src/builders.js`, and `src/worker.js` runs the simulation loop.
+After extracting the ZIP, start with `mechanica/STATUS-V2.md`. The bundled README and verification notes mainly describe version 1. Read the [physics model](source/src/physics.js), [scene builders](source/src/builders.js), or [worker loop](source/src/worker.js).
 
-With Node.js 20 or newer, run these commands from the extracted `mechanica/` folder to check the physics without building the Android app.
+With Node.js 20 or newer, run these commands from the [source directory](source/) or the extracted `mechanica/` folder to check the physics without building the Android app.
 
 ```sh
 node tests/physics.test.js
@@ -31,3 +31,7 @@ node tests/v2-physics.test.js
 ```
 
 All 15 checks passed on the published source with Node.js 24. They cover motion, energy, constraints, collisions, loading older scenes, and the version 2 builders. Android performance and device behavior still need separate testing.
+
+## Android release builds
+
+The Gradle project and the build script read `MECHANICA_SIGNING_PASSWORD` from the local environment. Keep the signing key and its password outside version control. Neither is needed for the physics tests.

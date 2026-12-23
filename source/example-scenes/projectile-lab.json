@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "name": "Projectile lab",
+  "bodies": [
+    {
+      "id": 1,
+      "name": "Projectile",
+      "p": [
+        -4,
+        0.7,
+        0
+      ],
+      "v": [
+        4,
+        8,
+        1.2
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.3,
+      "fixed": false,
+      "color": "#8b9dff"
+    }
+  ],
+  "links": [],
+  "world": {
+    "gravity": [
+      0,
+      -9.81,
+      0
+    ],
+    "drag": 0,
+    "floor": true,
+    "tilt": 0,
+    "collisions": true,
+    "restitution": 0.72,
+    "friction": 0.12,
+    "mutual": false,
+    "G": 1,
+    "softening": 0.15,
+    "hz": 240,
+    "iterations": 16
+  }
+}

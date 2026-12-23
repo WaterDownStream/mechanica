@@ -1,0 +1,18 @@
+Final browser run at the saved V2 checkpoint: PASSED (exit code 0).
+PASS idle rendering stopped; 0 renders / 800 ms
+PASS background worker under Android CSP; simulated 1.42 s
+PASS slider transaction / undo / redo
+PASS direct sphere drag
+PASS angle / speed launcher
+PASS searchable presets / empty canvas / spring fabric builder
+PASS 25-mass / 72-link worker scene
+PASS retained run / reset / graph overlay
+PASS CSV export / scene save
+PASS two-tap connect / elastic cord
+PASS 2D plane lock
+PASS responsive layouts / zero uncaught errors
+
+Original physics tests: 10 passed.
+New V2 physics tests: 5 passed.
+V2 APK: not yet successfully built or verified.
+Physical Android testing: not performed.

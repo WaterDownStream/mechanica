@@ -1,0 +1,10 @@
+PASS mobile startup / WebGL / play / pause
+PASS add / edit / undo / redo
+PASS connection builder
+PASS world controls
+PASS preset / motion / graph modes / CSV export
+PASS rewind and branch
+PASS local save / JSON export / JSON import
+PASS view settings / guide / camera controls
+PASS mobile / desktop layout and zero uncaught errors
+PASS compact screen / recovery after reload

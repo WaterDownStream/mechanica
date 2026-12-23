@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "name": "Double pendulum",
+  "bodies": [
+    {
+      "id": 1,
+      "name": "Pivot",
+      "p": [
+        0,
+        6,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.13,
+      "fixed": true,
+      "color": "#8b9dff"
+    },
+    {
+      "id": 2,
+      "name": "Upper bob",
+      "p": [
+        2,
+        5,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.25,
+      "fixed": false,
+      "color": "#ffb86b"
+    },
+    {
+      "id": 3,
+      "name": "Lower bob",
+      "p": [
+        3.5,
+        3.5,
+        0
+      ],
+      "v": [
+        0,
+        0,
+        0
+      ],
+      "force": [
+        0,
+        0,
+        0
+      ],
+      "drive": [
+        0,
+        0,
+        0
+      ],
+      "frequency": 1,
+      "phase": 0,
+      "mass": 1,
+      "radius": 0.25,
+      "fixed": false,
+      "color": "#72e2c3"
+    }
+  ],
+  "links": [
+    {
+      "a": 1,
+      "b": 2,
+      "type": "rod",
+      "length": 2.23606797749979,
+      "k": 30,
+      "damping": 0
+    },
+    {
+      "a": 2,
+      "b": 3,
+      "type": "rod",
+      "length": 2.1213203435596424,
+      "k": 30,
+      "damping": 0
+    }
+  ],
+  "world": {
+    "gravity": [
+      0,
+      -9.81,
+      0
+    ],
+    "drag": 0,
+    "floor": false,
+    "tilt": 0,
+    "collisions": false,
+    "restitution": 0.8,
+    "friction": 0.12,
+    "mutual": false,
+    "G": 1,
+    "softening": 0.15,
+    "hz": 480,
+    "iterations": 16
+  }
+}
